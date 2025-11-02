@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2436","Test case 1 - klik elemen","","Sun Nov 02 09:11:40 ICT 2025","passed","Sun Nov 02 09:11:43 ICT 2025","","Appium Demo Testing","",""
+"","2674","Test case 2 - klik elemen","","Sun Nov 02 09:10:46 ICT 2025","passed","Sun Nov 02 09:10:49 ICT 2025","","Appium Demo Testing","",""
+"","1","test case 3 - ","","Sun Nov 02 09:11:00 ICT 2025","skipped","Sun Nov 02 09:11:00 ICT 2025","","Appium Demo Testing","",""
+"","7710","Test case 2 - input ke elemen","","Sun Nov 02 09:11:45 ICT 2025","passed","Sun Nov 02 09:11:52 ICT 2025","","Appium Demo Testing","",""
